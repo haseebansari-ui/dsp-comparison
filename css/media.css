@@ -244,7 +244,21 @@
         background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url(../img/heroimg1.jpg) center center / cover no-repeat;
     }
 
-    
+    .offer-card{
+        height: inherit;
+    }
+
+    .step-card{
+        justify-content: center;
+    }
+
+    .why-card{
+        height: 230px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
 
 }
 
@@ -403,6 +417,10 @@
         margin-top: 6px;
     }
     
+    .offer-card{
+        padding: 40px 20px;
+    }
+
 }
 
 @media screen and (max-width: 579px){
