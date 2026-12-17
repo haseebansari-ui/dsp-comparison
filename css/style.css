@@ -3329,3 +3329,22 @@ html {
     font-size: 13px;
 }
 
+/* ---- Change Css ---- */
+
+.hr-contact-list li:nth-child(2) a{   
+    color: #0d6efd;
+}
+
+.hr-contact-list li:nth-child(3) a{   
+    color: #0d6efd;
+}
+
+.hr-contact-list {
+    list-style: none !important;
+    margin-left: 0 !important;
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
