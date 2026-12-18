@@ -2686,7 +2686,7 @@ html {
 
 .terms-item {
     position: relative;
-    padding-bottom: 32px;
+    /* padding-bottom: 32px; */
     margin-bottom: 32px;
     border-bottom: 1px solid var(--border-color);
     scroll-margin-top: 100px;
@@ -3136,7 +3136,7 @@ html {
 
 .policy-card {
     position: relative;
-    padding-bottom: 32px;
+    /* padding-bottom: 32px; */
     margin-bottom: 32px;
     border-bottom: 1px solid var(--border-color);
     scroll-margin-top: 110px;
