@@ -1789,6 +1789,7 @@ animation:float 4s ease infinite;
     background:var(--bg-color-green-shade2);
     color: var(--white-color);
     border-radius: 0.5rem;
+    text-transform: capitalize;
 }
 
 .insurance-form .form-group select{
