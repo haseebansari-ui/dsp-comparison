@@ -420,7 +420,7 @@ header{
 .hero-btn .get-quote:hover{
     transform: translateY(-4px);
 }
-.hero-btn .explore-btn{
+.hero-btn .get-quote.explore-btn{
     border: 1px  solid rgba(255, 255, 255, .2);
     background: rgba(75, 75, 75, 0.349);
     backdrop-filter: blur(14px);
