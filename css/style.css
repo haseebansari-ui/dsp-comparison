@@ -425,7 +425,7 @@ header{
     background: rgba(75, 75, 75, 0.349);
     backdrop-filter: blur(14px);
     color: var(--white-color);
-    width: 240px;
+    width: 245px;
 }
 
 .hero-btn{
